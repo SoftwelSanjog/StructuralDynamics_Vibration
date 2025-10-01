@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27130.2027
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "StructuralDynamics_Vibration", "StructuralDynamics_Vibration\StructuralDynamics_Vibration.vbproj", "{1219047D-6BC7-4150-85B0-C5CD37301636}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		CD_ROM|Any CPU = CD_ROM|Any CPU
+		Debug|Any CPU = Debug|Any CPU
+		DVD-5|Any CPU = DVD-5|Any CPU
+		Release|Any CPU = Release|Any CPU
+		SingleImage|Any CPU = SingleImage|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.CD_ROM|Any CPU.ActiveCfg = Release|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.CD_ROM|Any CPU.Build.0 = Release|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.DVD-5|Any CPU.ActiveCfg = Debug|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.DVD-5|Any CPU.Build.0 = Debug|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.SingleImage|Any CPU.ActiveCfg = Release|Any CPU
+		{1219047D-6BC7-4150-85B0-C5CD37301636}.SingleImage|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5EA2A43A-573D-4B81-82FB-C36A913B141E}
+	EndGlobalSection
+EndGlobal

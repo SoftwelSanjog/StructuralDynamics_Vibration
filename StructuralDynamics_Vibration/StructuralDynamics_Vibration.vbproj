@@ -1,0 +1,561 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1219047D-6BC7-4150-85B0-C5CD37301636}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>StructuralDynamics_Vibration.My.MyApplication</StartupObject>
+    <RootNamespace>StructuralDynamics_Vibration</RootNamespace>
+    <AssemblyName>StructuralDynamics_Vibration</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <PublishUrl>ftp://oldphoto%40143.95.235.88/civillearn.oldphotosofnepal.com/eq/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>http://civillearn.oldphotosofnepal.com/eq/</InstallUrl>
+    <ProductName>StructuralDynamics</ProductName>
+    <PublisherName>Er.Sanjog Shakya</PublisherName>
+    <SuiteName>Method</SuiteName>
+    <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
+    <WebPage>index.htm</WebPage>
+    <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
+    <ApplicationRevision>3</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>StructuralDynamics_Vibration.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>StructuralDynamics_Vibration.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>EF696B48D6D376FBC61A22F142F42011C466B887</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>StructuralDynamics_Vibration_2_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>curve.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="NPlot, Version=0.9.10.0, Culture=neutral, PublicKeyToken=4eda430eb4395eb1, processorArchitecture=MSIL">
+      <HintPath>..\packages\NPlot.0.9.10.0\lib\net20\NPlot.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class\Generic.vb" />
+    <Compile Include="Class\Vibration\DampedForcedVibration.vb" />
+    <Compile Include="Class\Vibration\DampedFreeVibration.vb" />
+    <Compile Include="Class\Vibration\UndampedForcedVibration.vb" />
+    <Compile Include="Forms\frmBrowser.Designer.vb">
+      <DependentUpon>frmBrowser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmBrowser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmDampedForced.Designer.vb">
+      <DependentUpon>frmDampedForced.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmDampedForced.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmdampedfreecomparision.Designer.vb">
+      <DependentUpon>frmdampedfreecomparision.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmdampedfreecomparision.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmForcedUndamped.Designer.vb">
+      <DependentUpon>frmForcedUndamped.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmForcedUndamped.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmFreeDamped.Designer.vb">
+      <DependentUpon>frmFreeDamped.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmFreeDamped.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmFreeUndamped.Designer.vb">
+      <DependentUpon>frmFreeUndamped.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmFreeUndamped.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.vb">
+      <DependentUpon>frmMain.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Interface\IGraphDrawable.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Class\Vibration\UndampedFreeVibration.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\frmBrowser.resx">
+      <DependentUpon>frmBrowser.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmDampedForced.resx">
+      <DependentUpon>frmDampedForced.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmdampedfreecomparision.resx">
+      <DependentUpon>frmdampedfreecomparision.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmForcedUndamped.resx">
+      <DependentUpon>frmForcedUndamped.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmFreeDamped.resx">
+      <DependentUpon>frmFreeDamped.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmFreeUndamped.resx">
+      <DependentUpon>frmFreeUndamped.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+    <None Include="StructuralDynamics_Vibration_1_TemporaryKey.pfx" />
+    <None Include="StructuralDynamics_Vibration_2_TemporaryKey.pfx" />
+    <None Include="StructuralDynamics_Vibration_TemporaryKey.pfx" />
+    <None Include="support\dampedforcedvibration_files\themedata.thmx" />
+    <None Include="support\dampedfreevibration_files\themedata.thmx" />
+    <None Include="support\Undampedforcedvibration_files\themedata.thmx" />
+    <None Include="support\undampedfreevibration_files\oledata.mso" />
+    <None Include="support\undampedfreevibration_files\themedata.thmx" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="curve.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration.htm">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\colorschememapping.xml" />
+    <Content Include="support\dampedforcedvibration_files\filelist.xml" />
+    <Content Include="support\dampedforcedvibration_files\header.htm" />
+    <Content Include="support\dampedforcedvibration_files\image001.jpg" />
+    <Content Include="support\dampedforcedvibration_files\image002.jpg" />
+    <Content Include="support\dampedforcedvibration_files\image003.png" />
+    <Content Include="support\dampedforcedvibration_files\image004.png" />
+    <Content Include="support\dampedforcedvibration_files\image005.png" />
+    <Content Include="support\dampedforcedvibration_files\image006.png" />
+    <Content Include="support\dampedforcedvibration_files\image007.png" />
+    <Content Include="support\dampedforcedvibration_files\image008.png" />
+    <Content Include="support\dampedforcedvibration_files\image009.png" />
+    <Content Include="support\dampedforcedvibration_files\image010.png" />
+    <Content Include="support\dampedforcedvibration_files\image011.png" />
+    <Content Include="support\dampedforcedvibration_files\image012.png" />
+    <Content Include="support\dampedforcedvibration_files\image013.png" />
+    <Content Include="support\dampedforcedvibration_files\image014.png" />
+    <Content Include="support\dampedforcedvibration_files\image015.png" />
+    <Content Include="support\dampedforcedvibration_files\image016.png" />
+    <Content Include="support\dampedforcedvibration_files\image017.png" />
+    <Content Include="support\dampedforcedvibration_files\image018.png" />
+    <Content Include="support\dampedforcedvibration_files\image019.png" />
+    <Content Include="support\dampedforcedvibration_files\image020.png" />
+    <Content Include="support\dampedforcedvibration_files\image021.png" />
+    <Content Include="support\dampedforcedvibration_files\image022.png" />
+    <Content Include="support\dampedforcedvibration_files\image023.png" />
+    <Content Include="support\dampedforcedvibration_files\image024.png" />
+    <Content Include="support\dampedforcedvibration_files\image025.png" />
+    <Content Include="support\dampedforcedvibration_files\image026.png" />
+    <Content Include="support\dampedforcedvibration_files\image027.png" />
+    <Content Include="support\dampedforcedvibration_files\image028.png" />
+    <Content Include="support\dampedforcedvibration_files\image029.png" />
+    <Content Include="support\dampedforcedvibration_files\image030.png" />
+    <Content Include="support\dampedforcedvibration_files\image031.png" />
+    <Content Include="support\dampedforcedvibration_files\image032.png" />
+    <Content Include="support\dampedforcedvibration_files\image033.png" />
+    <Content Include="support\dampedforcedvibration_files\image034.png" />
+    <Content Include="support\dampedforcedvibration_files\image035.png" />
+    <Content Include="support\dampedforcedvibration_files\image036.png" />
+    <Content Include="support\dampedforcedvibration_files\image037.png" />
+    <Content Include="support\dampedforcedvibration_files\image038.png" />
+    <Content Include="support\dampedforcedvibration_files\image039.png" />
+    <Content Include="support\dampedforcedvibration_files\image040.png" />
+    <Content Include="support\dampedforcedvibration_files\image041.png" />
+    <Content Include="support\dampedforcedvibration_files\image042.png" />
+    <Content Include="support\dampedforcedvibration_files\image043.png" />
+    <Content Include="support\dampedforcedvibration_files\image044.png" />
+    <Content Include="support\dampedforcedvibration_files\image045.png" />
+    <Content Include="support\dampedforcedvibration_files\image046.png" />
+    <Content Include="support\dampedforcedvibration_files\image047.png" />
+    <Content Include="support\dampedforcedvibration_files\image048.png" />
+    <Content Include="support\dampedforcedvibration_files\image049.png" />
+    <Content Include="support\dampedforcedvibration_files\image050.png" />
+    <Content Include="support\dampedforcedvibration_files\image051.png" />
+    <Content Include="support\dampedforcedvibration_files\image052.png" />
+    <Content Include="support\dampedforcedvibration_files\image053.png" />
+    <Content Include="support\dampedforcedvibration_files\image054.png" />
+    <Content Include="support\dampedforcedvibration_files\image055.png" />
+    <Content Include="support\dampedforcedvibration_files\image056.png" />
+    <Content Include="support\dampedforcedvibration_files\image057.png" />
+    <Content Include="support\dampedforcedvibration_files\image058.png" />
+    <Content Include="support\dampedforcedvibration_files\image059.png" />
+    <Content Include="support\dampedforcedvibration_files\image060.png" />
+    <Content Include="support\dampedforcedvibration_files\image061.png" />
+    <Content Include="support\dampedforcedvibration_files\image062.png" />
+    <Content Include="support\dampedforcedvibration_files\image063.png" />
+    <Content Include="support\dampedforcedvibration_files\image064.png" />
+    <Content Include="support\dampedforcedvibration_files\image065.png" />
+    <Content Include="support\dampedforcedvibration_files\image066.png" />
+    <Content Include="support\dampedforcedvibration_files\image067.png" />
+    <Content Include="support\dampedforcedvibration_files\image068.png" />
+    <Content Include="support\dampedforcedvibration_files\image069.png" />
+    <Content Include="support\dampedforcedvibration_files\image070.png" />
+    <Content Include="support\dampedforcedvibration_files\image071.png" />
+    <Content Include="support\dampedforcedvibration_files\image072.png" />
+    <Content Include="support\dampedforcedvibration_files\image073.png" />
+    <Content Include="support\dampedforcedvibration_files\image074.png" />
+    <Content Include="support\dampedforcedvibration_files\image075.png" />
+    <Content Include="support\dampedforcedvibration_files\image076.png" />
+    <Content Include="support\dampedforcedvibration_files\image077.png" />
+    <Content Include="support\dampedforcedvibration_files\image078.png" />
+    <Content Include="support\dampedforcedvibration_files\image079.png" />
+    <Content Include="support\dampedforcedvibration_files\image080.png" />
+    <Content Include="support\dampedforcedvibration_files\image081.png" />
+    <Content Include="support\dampedforcedvibration_files\item0001.xml" />
+    <Content Include="support\dampedforcedvibration_files\props002.xml" />
+    <Content Include="support\dampedfreevibration.htm">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\colorschememapping.xml" />
+    <Content Include="support\dampedfreevibration_files\filelist.xml" />
+    <Content Include="support\dampedfreevibration_files\header.htm" />
+    <Content Include="support\dampedfreevibration_files\image001.png" />
+    <Content Include="support\dampedfreevibration_files\image002.png" />
+    <Content Include="support\dampedfreevibration_files\image003.png" />
+    <Content Include="support\dampedfreevibration_files\image004.png" />
+    <Content Include="support\dampedfreevibration_files\image005.png" />
+    <Content Include="support\dampedfreevibration_files\image006.png" />
+    <Content Include="support\dampedfreevibration_files\image007.png" />
+    <Content Include="support\dampedfreevibration_files\image008.png" />
+    <Content Include="support\dampedfreevibration_files\image009.png" />
+    <Content Include="support\dampedfreevibration_files\image010.png" />
+    <Content Include="support\dampedfreevibration_files\image011.png" />
+    <Content Include="support\dampedfreevibration_files\image012.png" />
+    <Content Include="support\dampedfreevibration_files\image013.png" />
+    <Content Include="support\dampedfreevibration_files\image014.png" />
+    <Content Include="support\dampedfreevibration_files\image015.png" />
+    <Content Include="support\dampedfreevibration_files\image016.png" />
+    <Content Include="support\dampedfreevibration_files\image017.png" />
+    <Content Include="support\dampedfreevibration_files\image018.png" />
+    <Content Include="support\dampedfreevibration_files\image019.png" />
+    <Content Include="support\dampedfreevibration_files\image020.png" />
+    <Content Include="support\dampedfreevibration_files\image021.png" />
+    <Content Include="support\dampedfreevibration_files\image022.png" />
+    <Content Include="support\dampedfreevibration_files\image023.png" />
+    <Content Include="support\dampedfreevibration_files\image024.png" />
+    <Content Include="support\dampedfreevibration_files\image025.png" />
+    <Content Include="support\dampedfreevibration_files\image026.png" />
+    <Content Include="support\dampedfreevibration_files\image027.png" />
+    <Content Include="support\dampedfreevibration_files\image028.png" />
+    <Content Include="support\dampedfreevibration_files\image029.png" />
+    <Content Include="support\dampedfreevibration_files\image030.png" />
+    <Content Include="support\dampedfreevibration_files\image031.png" />
+    <Content Include="support\dampedfreevibration_files\image032.png" />
+    <Content Include="support\dampedfreevibration_files\image033.png" />
+    <Content Include="support\dampedfreevibration_files\image034.png" />
+    <Content Include="support\dampedfreevibration_files\image035.png" />
+    <Content Include="support\dampedfreevibration_files\image036.png" />
+    <Content Include="support\dampedfreevibration_files\image037.png" />
+    <Content Include="support\dampedfreevibration_files\image038.png" />
+    <Content Include="support\dampedfreevibration_files\image039.png" />
+    <Content Include="support\dampedfreevibration_files\image040.png" />
+    <Content Include="support\dampedfreevibration_files\image041.png" />
+    <Content Include="support\dampedfreevibration_files\image042.png" />
+    <Content Include="support\dampedfreevibration_files\image043.png" />
+    <Content Include="support\dampedfreevibration_files\image044.png" />
+    <Content Include="support\dampedfreevibration_files\image045.png" />
+    <Content Include="support\dampedfreevibration_files\image046.png" />
+    <Content Include="support\dampedfreevibration_files\image047.png" />
+    <Content Include="support\dampedfreevibration_files\image048.png" />
+    <Content Include="support\dampedfreevibration_files\image049.png" />
+    <Content Include="support\dampedfreevibration_files\image050.png" />
+    <Content Include="support\dampedfreevibration_files\image051.png" />
+    <Content Include="support\dampedfreevibration_files\image052.png" />
+    <Content Include="support\dampedfreevibration_files\image053.png" />
+    <Content Include="support\dampedfreevibration_files\image054.png" />
+    <Content Include="support\dampedfreevibration_files\image055.png" />
+    <Content Include="support\dampedfreevibration_files\image056.png" />
+    <Content Include="support\dampedfreevibration_files\image057.png" />
+    <Content Include="support\dampedfreevibration_files\image058.png" />
+    <Content Include="support\dampedfreevibration_files\image059.png" />
+    <Content Include="support\dampedfreevibration_files\image060.png" />
+    <Content Include="support\dampedfreevibration_files\image061.png" />
+    <Content Include="support\dampedfreevibration_files\image062.png" />
+    <Content Include="support\dampedfreevibration_files\image063.png" />
+    <Content Include="support\dampedfreevibration_files\image064.png" />
+    <Content Include="support\dampedfreevibration_files\image065.png" />
+    <Content Include="support\dampedfreevibration_files\image066.png" />
+    <Content Include="support\dampedfreevibration_files\image067.png" />
+    <Content Include="support\dampedfreevibration_files\image068.png" />
+    <Content Include="support\dampedfreevibration_files\image069.png" />
+    <Content Include="support\dampedfreevibration_files\image070.png" />
+    <Content Include="support\dampedfreevibration_files\image071.png" />
+    <Content Include="support\dampedfreevibration_files\item0001.xml" />
+    <Content Include="support\dampedfreevibration_files\props002.xml" />
+    <Content Include="support\Undampedforcedvibration.htm">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\colorschememapping.xml" />
+    <Content Include="support\Undampedforcedvibration_files\filelist.xml" />
+    <Content Include="support\Undampedforcedvibration_files\header.htm" />
+    <Content Include="support\Undampedforcedvibration_files\image001.jpg" />
+    <Content Include="support\Undampedforcedvibration_files\image002.png" />
+    <Content Include="support\Undampedforcedvibration_files\image003.png" />
+    <Content Include="support\Undampedforcedvibration_files\image004.png" />
+    <Content Include="support\Undampedforcedvibration_files\image005.png" />
+    <Content Include="support\Undampedforcedvibration_files\image006.png" />
+    <Content Include="support\Undampedforcedvibration_files\image007.png" />
+    <Content Include="support\Undampedforcedvibration_files\image008.png" />
+    <Content Include="support\Undampedforcedvibration_files\image009.png" />
+    <Content Include="support\Undampedforcedvibration_files\image010.png" />
+    <Content Include="support\Undampedforcedvibration_files\image011.png" />
+    <Content Include="support\Undampedforcedvibration_files\image012.png" />
+    <Content Include="support\Undampedforcedvibration_files\image013.png" />
+    <Content Include="support\Undampedforcedvibration_files\image014.png" />
+    <Content Include="support\Undampedforcedvibration_files\image015.png" />
+    <Content Include="support\Undampedforcedvibration_files\image016.png" />
+    <Content Include="support\Undampedforcedvibration_files\image017.png" />
+    <Content Include="support\Undampedforcedvibration_files\image018.png" />
+    <Content Include="support\Undampedforcedvibration_files\image019.png" />
+    <Content Include="support\Undampedforcedvibration_files\image020.png" />
+    <Content Include="support\Undampedforcedvibration_files\image021.png" />
+    <Content Include="support\Undampedforcedvibration_files\image022.png" />
+    <Content Include="support\Undampedforcedvibration_files\image023.png" />
+    <Content Include="support\Undampedforcedvibration_files\image024.png" />
+    <Content Include="support\Undampedforcedvibration_files\image025.png" />
+    <Content Include="support\Undampedforcedvibration_files\image026.png" />
+    <Content Include="support\Undampedforcedvibration_files\image027.png" />
+    <Content Include="support\Undampedforcedvibration_files\image028.png" />
+    <Content Include="support\Undampedforcedvibration_files\image029.png" />
+    <Content Include="support\Undampedforcedvibration_files\image030.png" />
+    <Content Include="support\Undampedforcedvibration_files\image031.png" />
+    <Content Include="support\Undampedforcedvibration_files\image032.png" />
+    <Content Include="support\Undampedforcedvibration_files\image033.png" />
+    <Content Include="support\Undampedforcedvibration_files\image034.png" />
+    <Content Include="support\Undampedforcedvibration_files\image035.png" />
+    <Content Include="support\Undampedforcedvibration_files\image036.png" />
+    <Content Include="support\Undampedforcedvibration_files\image037.png" />
+    <Content Include="support\Undampedforcedvibration_files\image038.png" />
+    <Content Include="support\Undampedforcedvibration_files\image039.png" />
+    <Content Include="support\Undampedforcedvibration_files\image040.png" />
+    <Content Include="support\Undampedforcedvibration_files\image041.png" />
+    <Content Include="support\Undampedforcedvibration_files\image042.png" />
+    <Content Include="support\Undampedforcedvibration_files\image043.png" />
+    <Content Include="support\Undampedforcedvibration_files\image044.png" />
+    <Content Include="support\Undampedforcedvibration_files\image045.png" />
+    <Content Include="support\Undampedforcedvibration_files\image046.png" />
+    <Content Include="support\Undampedforcedvibration_files\image047.png" />
+    <Content Include="support\Undampedforcedvibration_files\image048.png" />
+    <Content Include="support\Undampedforcedvibration_files\image049.png" />
+    <Content Include="support\Undampedforcedvibration_files\image050.png" />
+    <Content Include="support\Undampedforcedvibration_files\image051.png" />
+    <Content Include="support\Undampedforcedvibration_files\image052.png" />
+    <Content Include="support\Undampedforcedvibration_files\image053.png" />
+    <Content Include="support\Undampedforcedvibration_files\image054.png" />
+    <Content Include="support\Undampedforcedvibration_files\image055.png" />
+    <Content Include="support\Undampedforcedvibration_files\image056.png" />
+    <Content Include="support\Undampedforcedvibration_files\image057.png" />
+    <Content Include="support\Undampedforcedvibration_files\image058.png" />
+    <Content Include="support\Undampedforcedvibration_files\image059.png" />
+    <Content Include="support\Undampedforcedvibration_files\image060.png" />
+    <Content Include="support\Undampedforcedvibration_files\image061.png" />
+    <Content Include="support\Undampedforcedvibration_files\image062.png" />
+    <Content Include="support\Undampedforcedvibration_files\image063.png" />
+    <Content Include="support\Undampedforcedvibration_files\image064.png" />
+    <Content Include="support\Undampedforcedvibration_files\image065.png" />
+    <Content Include="support\Undampedforcedvibration_files\image066.png" />
+    <Content Include="support\Undampedforcedvibration_files\image067.png" />
+    <Content Include="support\Undampedforcedvibration_files\image068.png" />
+    <Content Include="support\Undampedforcedvibration_files\image069.png" />
+    <Content Include="support\Undampedforcedvibration_files\image070.png" />
+    <Content Include="support\Undampedforcedvibration_files\image071.png" />
+    <Content Include="support\Undampedforcedvibration_files\image072.png" />
+    <Content Include="support\Undampedforcedvibration_files\image073.png" />
+    <Content Include="support\Undampedforcedvibration_files\image074.png" />
+    <Content Include="support\Undampedforcedvibration_files\image075.png" />
+    <Content Include="support\Undampedforcedvibration_files\image076.png" />
+    <Content Include="support\Undampedforcedvibration_files\image077.png" />
+    <Content Include="support\Undampedforcedvibration_files\image078.png" />
+    <Content Include="support\Undampedforcedvibration_files\image079.png" />
+    <Content Include="support\Undampedforcedvibration_files\image080.png" />
+    <Content Include="support\Undampedforcedvibration_files\image081.png" />
+    <Content Include="support\Undampedforcedvibration_files\image082.png" />
+    <Content Include="support\Undampedforcedvibration_files\item0001.xml" />
+    <Content Include="support\Undampedforcedvibration_files\props002.xml" />
+    <Content Include="support\undampedfreevibration.htm">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\colorschememapping.xml" />
+    <Content Include="support\undampedfreevibration_files\filelist.xml" />
+    <Content Include="support\undampedfreevibration_files\header.htm" />
+    <Content Include="support\undampedfreevibration_files\image001.png" />
+    <Content Include="support\undampedfreevibration_files\image002.png" />
+    <Content Include="support\undampedfreevibration_files\image003.png" />
+    <Content Include="support\undampedfreevibration_files\image004.png" />
+    <Content Include="support\undampedfreevibration_files\image005.png" />
+    <Content Include="support\undampedfreevibration_files\image006.png" />
+    <Content Include="support\undampedfreevibration_files\image007.png" />
+    <Content Include="support\undampedfreevibration_files\image008.png" />
+    <Content Include="support\undampedfreevibration_files\image009.png" />
+    <Content Include="support\undampedfreevibration_files\image010.png" />
+    <Content Include="support\undampedfreevibration_files\image011.png" />
+    <Content Include="support\undampedfreevibration_files\image012.png" />
+    <Content Include="support\undampedfreevibration_files\image013.png" />
+    <Content Include="support\undampedfreevibration_files\image014.png" />
+    <Content Include="support\undampedfreevibration_files\image015.png" />
+    <Content Include="support\undampedfreevibration_files\image016.png" />
+    <Content Include="support\undampedfreevibration_files\image017.png" />
+    <Content Include="support\undampedfreevibration_files\image018.png" />
+    <Content Include="support\undampedfreevibration_files\image019.png" />
+    <Content Include="support\undampedfreevibration_files\image020.png" />
+    <Content Include="support\undampedfreevibration_files\image021.png" />
+    <Content Include="support\undampedfreevibration_files\image022.png" />
+    <Content Include="support\undampedfreevibration_files\image023.png" />
+    <Content Include="support\undampedfreevibration_files\image024.png" />
+    <Content Include="support\undampedfreevibration_files\image025.png" />
+    <Content Include="support\undampedfreevibration_files\image026.png" />
+    <Content Include="support\undampedfreevibration_files\image027.png" />
+    <Content Include="support\undampedfreevibration_files\image028.png" />
+    <Content Include="support\undampedfreevibration_files\image029.png" />
+    <Content Include="support\undampedfreevibration_files\image030.png" />
+    <Content Include="support\undampedfreevibration_files\item0001.xml" />
+    <Content Include="support\undampedfreevibration_files\props002.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <PublishFile Include="curve.ico">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
