@@ -15,7 +15,7 @@
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <TargetFrameworkProfile />
     <IsWebBootstrapper>true</IsWebBootstrapper>
-    <PublishUrl>ftp://oldphoto%40143.95.235.88/civillearn.oldphotosofnepal.com/eq/</PublishUrl>
+    <PublishUrl>C:\Users\shaky\Downloads\Structure Vibration Release\</PublishUrl>
     <Install>true</Install>
     <InstallFrom>Web</InstallFrom>
     <UpdateEnabled>true</UpdateEnabled>
@@ -25,14 +25,13 @@
     <UpdatePeriodically>false</UpdatePeriodically>
     <UpdateRequired>false</UpdateRequired>
     <MapFileExtensions>true</MapFileExtensions>
-    <InstallUrl>http://civillearn.oldphotosofnepal.com/eq/</InstallUrl>
+    <InstallUrl>https://sipnepal.org/free/</InstallUrl>
     <ProductName>StructuralDynamics</ProductName>
     <PublisherName>Er.Sanjog Shakya</PublisherName>
     <SuiteName>Method</SuiteName>
     <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
     <WebPage>index.htm</WebPage>
-    <OpenBrowserOnPublish>false</OpenBrowserOnPublish>
-    <ApplicationRevision>3</ApplicationRevision>
+    <ApplicationRevision>5</ApplicationRevision>
     <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <CreateDesktopShortcut>true</CreateDesktopShortcut>
@@ -228,11 +227,21 @@
     <None Include="StructuralDynamics_Vibration_1_TemporaryKey.pfx" />
     <None Include="StructuralDynamics_Vibration_2_TemporaryKey.pfx" />
     <None Include="StructuralDynamics_Vibration_TemporaryKey.pfx" />
-    <None Include="support\dampedforcedvibration_files\themedata.thmx" />
-    <None Include="support\dampedfreevibration_files\themedata.thmx" />
-    <None Include="support\Undampedforcedvibration_files\themedata.thmx" />
-    <None Include="support\undampedfreevibration_files\oledata.mso" />
-    <None Include="support\undampedfreevibration_files\themedata.thmx" />
+    <Content Include="support\dampedforcedvibration_files\themedata.thmx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\themedata.thmx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\themedata.thmx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\oledata.mso">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\themedata.thmx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <ItemGroup>
     <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
@@ -248,299 +257,867 @@
     <Content Include="support\dampedforcedvibration.htm">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-    <Content Include="support\dampedforcedvibration_files\colorschememapping.xml" />
-    <Content Include="support\dampedforcedvibration_files\filelist.xml" />
-    <Content Include="support\dampedforcedvibration_files\header.htm" />
-    <Content Include="support\dampedforcedvibration_files\image001.jpg" />
-    <Content Include="support\dampedforcedvibration_files\image002.jpg" />
-    <Content Include="support\dampedforcedvibration_files\image003.png" />
-    <Content Include="support\dampedforcedvibration_files\image004.png" />
-    <Content Include="support\dampedforcedvibration_files\image005.png" />
-    <Content Include="support\dampedforcedvibration_files\image006.png" />
-    <Content Include="support\dampedforcedvibration_files\image007.png" />
-    <Content Include="support\dampedforcedvibration_files\image008.png" />
-    <Content Include="support\dampedforcedvibration_files\image009.png" />
-    <Content Include="support\dampedforcedvibration_files\image010.png" />
-    <Content Include="support\dampedforcedvibration_files\image011.png" />
-    <Content Include="support\dampedforcedvibration_files\image012.png" />
-    <Content Include="support\dampedforcedvibration_files\image013.png" />
-    <Content Include="support\dampedforcedvibration_files\image014.png" />
-    <Content Include="support\dampedforcedvibration_files\image015.png" />
-    <Content Include="support\dampedforcedvibration_files\image016.png" />
-    <Content Include="support\dampedforcedvibration_files\image017.png" />
-    <Content Include="support\dampedforcedvibration_files\image018.png" />
-    <Content Include="support\dampedforcedvibration_files\image019.png" />
-    <Content Include="support\dampedforcedvibration_files\image020.png" />
-    <Content Include="support\dampedforcedvibration_files\image021.png" />
-    <Content Include="support\dampedforcedvibration_files\image022.png" />
-    <Content Include="support\dampedforcedvibration_files\image023.png" />
-    <Content Include="support\dampedforcedvibration_files\image024.png" />
-    <Content Include="support\dampedforcedvibration_files\image025.png" />
-    <Content Include="support\dampedforcedvibration_files\image026.png" />
-    <Content Include="support\dampedforcedvibration_files\image027.png" />
-    <Content Include="support\dampedforcedvibration_files\image028.png" />
-    <Content Include="support\dampedforcedvibration_files\image029.png" />
-    <Content Include="support\dampedforcedvibration_files\image030.png" />
-    <Content Include="support\dampedforcedvibration_files\image031.png" />
-    <Content Include="support\dampedforcedvibration_files\image032.png" />
-    <Content Include="support\dampedforcedvibration_files\image033.png" />
-    <Content Include="support\dampedforcedvibration_files\image034.png" />
-    <Content Include="support\dampedforcedvibration_files\image035.png" />
-    <Content Include="support\dampedforcedvibration_files\image036.png" />
-    <Content Include="support\dampedforcedvibration_files\image037.png" />
-    <Content Include="support\dampedforcedvibration_files\image038.png" />
-    <Content Include="support\dampedforcedvibration_files\image039.png" />
-    <Content Include="support\dampedforcedvibration_files\image040.png" />
-    <Content Include="support\dampedforcedvibration_files\image041.png" />
-    <Content Include="support\dampedforcedvibration_files\image042.png" />
-    <Content Include="support\dampedforcedvibration_files\image043.png" />
-    <Content Include="support\dampedforcedvibration_files\image044.png" />
-    <Content Include="support\dampedforcedvibration_files\image045.png" />
-    <Content Include="support\dampedforcedvibration_files\image046.png" />
-    <Content Include="support\dampedforcedvibration_files\image047.png" />
-    <Content Include="support\dampedforcedvibration_files\image048.png" />
-    <Content Include="support\dampedforcedvibration_files\image049.png" />
-    <Content Include="support\dampedforcedvibration_files\image050.png" />
-    <Content Include="support\dampedforcedvibration_files\image051.png" />
-    <Content Include="support\dampedforcedvibration_files\image052.png" />
-    <Content Include="support\dampedforcedvibration_files\image053.png" />
-    <Content Include="support\dampedforcedvibration_files\image054.png" />
-    <Content Include="support\dampedforcedvibration_files\image055.png" />
-    <Content Include="support\dampedforcedvibration_files\image056.png" />
-    <Content Include="support\dampedforcedvibration_files\image057.png" />
-    <Content Include="support\dampedforcedvibration_files\image058.png" />
-    <Content Include="support\dampedforcedvibration_files\image059.png" />
-    <Content Include="support\dampedforcedvibration_files\image060.png" />
-    <Content Include="support\dampedforcedvibration_files\image061.png" />
-    <Content Include="support\dampedforcedvibration_files\image062.png" />
-    <Content Include="support\dampedforcedvibration_files\image063.png" />
-    <Content Include="support\dampedforcedvibration_files\image064.png" />
-    <Content Include="support\dampedforcedvibration_files\image065.png" />
-    <Content Include="support\dampedforcedvibration_files\image066.png" />
-    <Content Include="support\dampedforcedvibration_files\image067.png" />
-    <Content Include="support\dampedforcedvibration_files\image068.png" />
-    <Content Include="support\dampedforcedvibration_files\image069.png" />
-    <Content Include="support\dampedforcedvibration_files\image070.png" />
-    <Content Include="support\dampedforcedvibration_files\image071.png" />
-    <Content Include="support\dampedforcedvibration_files\image072.png" />
-    <Content Include="support\dampedforcedvibration_files\image073.png" />
-    <Content Include="support\dampedforcedvibration_files\image074.png" />
-    <Content Include="support\dampedforcedvibration_files\image075.png" />
-    <Content Include="support\dampedforcedvibration_files\image076.png" />
-    <Content Include="support\dampedforcedvibration_files\image077.png" />
-    <Content Include="support\dampedforcedvibration_files\image078.png" />
-    <Content Include="support\dampedforcedvibration_files\image079.png" />
-    <Content Include="support\dampedforcedvibration_files\image080.png" />
-    <Content Include="support\dampedforcedvibration_files\image081.png" />
-    <Content Include="support\dampedforcedvibration_files\item0001.xml" />
-    <Content Include="support\dampedforcedvibration_files\props002.xml" />
+    <Content Include="support\dampedforcedvibration_files\colorschememapping.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\filelist.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\header.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image001.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image002.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image003.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image004.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image005.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image006.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image007.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image008.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image009.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image010.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image011.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image012.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image013.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image014.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image015.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image016.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image017.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image018.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image019.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image020.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image021.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image022.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image023.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image024.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image025.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image026.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image027.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image028.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image029.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image030.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image031.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image032.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image033.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image034.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image035.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image036.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image037.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image038.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image039.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image040.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image041.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image042.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image043.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image044.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image045.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image046.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image047.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image048.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image049.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image050.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image051.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image052.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image053.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image054.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image055.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image056.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image057.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image058.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image059.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image060.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image061.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image062.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image063.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image064.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image065.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image066.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image067.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image068.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image069.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image070.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image071.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image072.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image073.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image074.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image075.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image076.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image077.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image078.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image079.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image080.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\image081.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\item0001.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedforcedvibration_files\props002.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="support\dampedfreevibration.htm">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-    <Content Include="support\dampedfreevibration_files\colorschememapping.xml" />
-    <Content Include="support\dampedfreevibration_files\filelist.xml" />
-    <Content Include="support\dampedfreevibration_files\header.htm" />
-    <Content Include="support\dampedfreevibration_files\image001.png" />
-    <Content Include="support\dampedfreevibration_files\image002.png" />
-    <Content Include="support\dampedfreevibration_files\image003.png" />
-    <Content Include="support\dampedfreevibration_files\image004.png" />
-    <Content Include="support\dampedfreevibration_files\image005.png" />
-    <Content Include="support\dampedfreevibration_files\image006.png" />
-    <Content Include="support\dampedfreevibration_files\image007.png" />
-    <Content Include="support\dampedfreevibration_files\image008.png" />
-    <Content Include="support\dampedfreevibration_files\image009.png" />
-    <Content Include="support\dampedfreevibration_files\image010.png" />
-    <Content Include="support\dampedfreevibration_files\image011.png" />
-    <Content Include="support\dampedfreevibration_files\image012.png" />
-    <Content Include="support\dampedfreevibration_files\image013.png" />
-    <Content Include="support\dampedfreevibration_files\image014.png" />
-    <Content Include="support\dampedfreevibration_files\image015.png" />
-    <Content Include="support\dampedfreevibration_files\image016.png" />
-    <Content Include="support\dampedfreevibration_files\image017.png" />
-    <Content Include="support\dampedfreevibration_files\image018.png" />
-    <Content Include="support\dampedfreevibration_files\image019.png" />
-    <Content Include="support\dampedfreevibration_files\image020.png" />
-    <Content Include="support\dampedfreevibration_files\image021.png" />
-    <Content Include="support\dampedfreevibration_files\image022.png" />
-    <Content Include="support\dampedfreevibration_files\image023.png" />
-    <Content Include="support\dampedfreevibration_files\image024.png" />
-    <Content Include="support\dampedfreevibration_files\image025.png" />
-    <Content Include="support\dampedfreevibration_files\image026.png" />
-    <Content Include="support\dampedfreevibration_files\image027.png" />
-    <Content Include="support\dampedfreevibration_files\image028.png" />
-    <Content Include="support\dampedfreevibration_files\image029.png" />
-    <Content Include="support\dampedfreevibration_files\image030.png" />
-    <Content Include="support\dampedfreevibration_files\image031.png" />
-    <Content Include="support\dampedfreevibration_files\image032.png" />
-    <Content Include="support\dampedfreevibration_files\image033.png" />
-    <Content Include="support\dampedfreevibration_files\image034.png" />
-    <Content Include="support\dampedfreevibration_files\image035.png" />
-    <Content Include="support\dampedfreevibration_files\image036.png" />
-    <Content Include="support\dampedfreevibration_files\image037.png" />
-    <Content Include="support\dampedfreevibration_files\image038.png" />
-    <Content Include="support\dampedfreevibration_files\image039.png" />
-    <Content Include="support\dampedfreevibration_files\image040.png" />
-    <Content Include="support\dampedfreevibration_files\image041.png" />
-    <Content Include="support\dampedfreevibration_files\image042.png" />
-    <Content Include="support\dampedfreevibration_files\image043.png" />
-    <Content Include="support\dampedfreevibration_files\image044.png" />
-    <Content Include="support\dampedfreevibration_files\image045.png" />
-    <Content Include="support\dampedfreevibration_files\image046.png" />
-    <Content Include="support\dampedfreevibration_files\image047.png" />
-    <Content Include="support\dampedfreevibration_files\image048.png" />
-    <Content Include="support\dampedfreevibration_files\image049.png" />
-    <Content Include="support\dampedfreevibration_files\image050.png" />
-    <Content Include="support\dampedfreevibration_files\image051.png" />
-    <Content Include="support\dampedfreevibration_files\image052.png" />
-    <Content Include="support\dampedfreevibration_files\image053.png" />
-    <Content Include="support\dampedfreevibration_files\image054.png" />
-    <Content Include="support\dampedfreevibration_files\image055.png" />
-    <Content Include="support\dampedfreevibration_files\image056.png" />
-    <Content Include="support\dampedfreevibration_files\image057.png" />
-    <Content Include="support\dampedfreevibration_files\image058.png" />
-    <Content Include="support\dampedfreevibration_files\image059.png" />
-    <Content Include="support\dampedfreevibration_files\image060.png" />
-    <Content Include="support\dampedfreevibration_files\image061.png" />
-    <Content Include="support\dampedfreevibration_files\image062.png" />
-    <Content Include="support\dampedfreevibration_files\image063.png" />
-    <Content Include="support\dampedfreevibration_files\image064.png" />
-    <Content Include="support\dampedfreevibration_files\image065.png" />
-    <Content Include="support\dampedfreevibration_files\image066.png" />
-    <Content Include="support\dampedfreevibration_files\image067.png" />
-    <Content Include="support\dampedfreevibration_files\image068.png" />
-    <Content Include="support\dampedfreevibration_files\image069.png" />
-    <Content Include="support\dampedfreevibration_files\image070.png" />
-    <Content Include="support\dampedfreevibration_files\image071.png" />
-    <Content Include="support\dampedfreevibration_files\item0001.xml" />
-    <Content Include="support\dampedfreevibration_files\props002.xml" />
+    <Content Include="support\dampedfreevibration_files\colorschememapping.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\filelist.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\header.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image001.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image002.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image003.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image004.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image005.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image006.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image007.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image008.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image009.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image010.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image011.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image012.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image013.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image014.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image015.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image016.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image017.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image018.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image019.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image020.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image021.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image022.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image023.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image024.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image025.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image026.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image027.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image028.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image029.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image030.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image031.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image032.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image033.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image034.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image035.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image036.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image037.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image038.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image039.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image040.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image041.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image042.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image043.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image044.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image045.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image046.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image047.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image048.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image049.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image050.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image051.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image052.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image053.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image054.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image055.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image056.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image057.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image058.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image059.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image060.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image061.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image062.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image063.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image064.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image065.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image066.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image067.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image068.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image069.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image070.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\image071.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\item0001.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\dampedfreevibration_files\props002.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="support\Undampedforcedvibration.htm">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-    <Content Include="support\Undampedforcedvibration_files\colorschememapping.xml" />
-    <Content Include="support\Undampedforcedvibration_files\filelist.xml" />
-    <Content Include="support\Undampedforcedvibration_files\header.htm" />
-    <Content Include="support\Undampedforcedvibration_files\image001.jpg" />
-    <Content Include="support\Undampedforcedvibration_files\image002.png" />
-    <Content Include="support\Undampedforcedvibration_files\image003.png" />
-    <Content Include="support\Undampedforcedvibration_files\image004.png" />
-    <Content Include="support\Undampedforcedvibration_files\image005.png" />
-    <Content Include="support\Undampedforcedvibration_files\image006.png" />
-    <Content Include="support\Undampedforcedvibration_files\image007.png" />
-    <Content Include="support\Undampedforcedvibration_files\image008.png" />
-    <Content Include="support\Undampedforcedvibration_files\image009.png" />
-    <Content Include="support\Undampedforcedvibration_files\image010.png" />
-    <Content Include="support\Undampedforcedvibration_files\image011.png" />
-    <Content Include="support\Undampedforcedvibration_files\image012.png" />
-    <Content Include="support\Undampedforcedvibration_files\image013.png" />
-    <Content Include="support\Undampedforcedvibration_files\image014.png" />
-    <Content Include="support\Undampedforcedvibration_files\image015.png" />
-    <Content Include="support\Undampedforcedvibration_files\image016.png" />
-    <Content Include="support\Undampedforcedvibration_files\image017.png" />
-    <Content Include="support\Undampedforcedvibration_files\image018.png" />
-    <Content Include="support\Undampedforcedvibration_files\image019.png" />
-    <Content Include="support\Undampedforcedvibration_files\image020.png" />
-    <Content Include="support\Undampedforcedvibration_files\image021.png" />
-    <Content Include="support\Undampedforcedvibration_files\image022.png" />
-    <Content Include="support\Undampedforcedvibration_files\image023.png" />
-    <Content Include="support\Undampedforcedvibration_files\image024.png" />
-    <Content Include="support\Undampedforcedvibration_files\image025.png" />
-    <Content Include="support\Undampedforcedvibration_files\image026.png" />
-    <Content Include="support\Undampedforcedvibration_files\image027.png" />
-    <Content Include="support\Undampedforcedvibration_files\image028.png" />
-    <Content Include="support\Undampedforcedvibration_files\image029.png" />
-    <Content Include="support\Undampedforcedvibration_files\image030.png" />
-    <Content Include="support\Undampedforcedvibration_files\image031.png" />
-    <Content Include="support\Undampedforcedvibration_files\image032.png" />
-    <Content Include="support\Undampedforcedvibration_files\image033.png" />
-    <Content Include="support\Undampedforcedvibration_files\image034.png" />
-    <Content Include="support\Undampedforcedvibration_files\image035.png" />
-    <Content Include="support\Undampedforcedvibration_files\image036.png" />
-    <Content Include="support\Undampedforcedvibration_files\image037.png" />
-    <Content Include="support\Undampedforcedvibration_files\image038.png" />
-    <Content Include="support\Undampedforcedvibration_files\image039.png" />
-    <Content Include="support\Undampedforcedvibration_files\image040.png" />
-    <Content Include="support\Undampedforcedvibration_files\image041.png" />
-    <Content Include="support\Undampedforcedvibration_files\image042.png" />
-    <Content Include="support\Undampedforcedvibration_files\image043.png" />
-    <Content Include="support\Undampedforcedvibration_files\image044.png" />
-    <Content Include="support\Undampedforcedvibration_files\image045.png" />
-    <Content Include="support\Undampedforcedvibration_files\image046.png" />
-    <Content Include="support\Undampedforcedvibration_files\image047.png" />
-    <Content Include="support\Undampedforcedvibration_files\image048.png" />
-    <Content Include="support\Undampedforcedvibration_files\image049.png" />
-    <Content Include="support\Undampedforcedvibration_files\image050.png" />
-    <Content Include="support\Undampedforcedvibration_files\image051.png" />
-    <Content Include="support\Undampedforcedvibration_files\image052.png" />
-    <Content Include="support\Undampedforcedvibration_files\image053.png" />
-    <Content Include="support\Undampedforcedvibration_files\image054.png" />
-    <Content Include="support\Undampedforcedvibration_files\image055.png" />
-    <Content Include="support\Undampedforcedvibration_files\image056.png" />
-    <Content Include="support\Undampedforcedvibration_files\image057.png" />
-    <Content Include="support\Undampedforcedvibration_files\image058.png" />
-    <Content Include="support\Undampedforcedvibration_files\image059.png" />
-    <Content Include="support\Undampedforcedvibration_files\image060.png" />
-    <Content Include="support\Undampedforcedvibration_files\image061.png" />
-    <Content Include="support\Undampedforcedvibration_files\image062.png" />
-    <Content Include="support\Undampedforcedvibration_files\image063.png" />
-    <Content Include="support\Undampedforcedvibration_files\image064.png" />
-    <Content Include="support\Undampedforcedvibration_files\image065.png" />
-    <Content Include="support\Undampedforcedvibration_files\image066.png" />
-    <Content Include="support\Undampedforcedvibration_files\image067.png" />
-    <Content Include="support\Undampedforcedvibration_files\image068.png" />
-    <Content Include="support\Undampedforcedvibration_files\image069.png" />
-    <Content Include="support\Undampedforcedvibration_files\image070.png" />
-    <Content Include="support\Undampedforcedvibration_files\image071.png" />
-    <Content Include="support\Undampedforcedvibration_files\image072.png" />
-    <Content Include="support\Undampedforcedvibration_files\image073.png" />
-    <Content Include="support\Undampedforcedvibration_files\image074.png" />
-    <Content Include="support\Undampedforcedvibration_files\image075.png" />
-    <Content Include="support\Undampedforcedvibration_files\image076.png" />
-    <Content Include="support\Undampedforcedvibration_files\image077.png" />
-    <Content Include="support\Undampedforcedvibration_files\image078.png" />
-    <Content Include="support\Undampedforcedvibration_files\image079.png" />
-    <Content Include="support\Undampedforcedvibration_files\image080.png" />
-    <Content Include="support\Undampedforcedvibration_files\image081.png" />
-    <Content Include="support\Undampedforcedvibration_files\image082.png" />
-    <Content Include="support\Undampedforcedvibration_files\item0001.xml" />
-    <Content Include="support\Undampedforcedvibration_files\props002.xml" />
+    <Content Include="support\Undampedforcedvibration_files\colorschememapping.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\filelist.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\header.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image001.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image002.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image003.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image004.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image005.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image006.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image007.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image008.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image009.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image010.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image011.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image012.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image013.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image014.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image015.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image016.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image017.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image018.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image019.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image020.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image021.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image022.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image023.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image024.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image025.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image026.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image027.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image028.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image029.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image030.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image031.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image032.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image033.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image034.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image035.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image036.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image037.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image038.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image039.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image040.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image041.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image042.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image043.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image044.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image045.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image046.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image047.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image048.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image049.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image050.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image051.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image052.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image053.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image054.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image055.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image056.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image057.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image058.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image059.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image060.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image061.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image062.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image063.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image064.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image065.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image066.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image067.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image068.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image069.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image070.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image071.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image072.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image073.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image074.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image075.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image076.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image077.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image078.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image079.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image080.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image081.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\image082.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\item0001.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\Undampedforcedvibration_files\props002.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="support\undampedfreevibration.htm">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-    <Content Include="support\undampedfreevibration_files\colorschememapping.xml" />
-    <Content Include="support\undampedfreevibration_files\filelist.xml" />
-    <Content Include="support\undampedfreevibration_files\header.htm" />
-    <Content Include="support\undampedfreevibration_files\image001.png" />
-    <Content Include="support\undampedfreevibration_files\image002.png" />
-    <Content Include="support\undampedfreevibration_files\image003.png" />
-    <Content Include="support\undampedfreevibration_files\image004.png" />
-    <Content Include="support\undampedfreevibration_files\image005.png" />
-    <Content Include="support\undampedfreevibration_files\image006.png" />
-    <Content Include="support\undampedfreevibration_files\image007.png" />
-    <Content Include="support\undampedfreevibration_files\image008.png" />
-    <Content Include="support\undampedfreevibration_files\image009.png" />
-    <Content Include="support\undampedfreevibration_files\image010.png" />
-    <Content Include="support\undampedfreevibration_files\image011.png" />
-    <Content Include="support\undampedfreevibration_files\image012.png" />
-    <Content Include="support\undampedfreevibration_files\image013.png" />
-    <Content Include="support\undampedfreevibration_files\image014.png" />
-    <Content Include="support\undampedfreevibration_files\image015.png" />
-    <Content Include="support\undampedfreevibration_files\image016.png" />
-    <Content Include="support\undampedfreevibration_files\image017.png" />
-    <Content Include="support\undampedfreevibration_files\image018.png" />
-    <Content Include="support\undampedfreevibration_files\image019.png" />
-    <Content Include="support\undampedfreevibration_files\image020.png" />
-    <Content Include="support\undampedfreevibration_files\image021.png" />
-    <Content Include="support\undampedfreevibration_files\image022.png" />
-    <Content Include="support\undampedfreevibration_files\image023.png" />
-    <Content Include="support\undampedfreevibration_files\image024.png" />
-    <Content Include="support\undampedfreevibration_files\image025.png" />
-    <Content Include="support\undampedfreevibration_files\image026.png" />
-    <Content Include="support\undampedfreevibration_files\image027.png" />
-    <Content Include="support\undampedfreevibration_files\image028.png" />
-    <Content Include="support\undampedfreevibration_files\image029.png" />
-    <Content Include="support\undampedfreevibration_files\image030.png" />
-    <Content Include="support\undampedfreevibration_files\item0001.xml" />
-    <Content Include="support\undampedfreevibration_files\props002.xml" />
+    <Content Include="support\undampedfreevibration_files\colorschememapping.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\filelist.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\header.htm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image001.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image002.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image003.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image004.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image005.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image006.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image007.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image008.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image009.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image010.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image011.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image012.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image013.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image014.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image015.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image016.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image017.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image018.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image019.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image020.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image021.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image022.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image023.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image024.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image025.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image026.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image027.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image028.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image029.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\image030.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\item0001.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="support\undampedfreevibration_files\props002.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <ItemGroup>
     <PublishFile Include="curve.ico">
